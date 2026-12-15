@@ -1,13 +1,5 @@
-version: '3.8'
-
+# Repositorio desativado em 15/12/2026. Nucleo oficial: app-appetito-backend.
 services:
-  cardapio_digital:
-    container_name: appetito_cardapio_digital
-    build: .
-    ports:
-      - "8003:8003"
-    env_file:
-      - .env
-    volumes:
-      - .:/app
-    command: uvicorn main:app --host 0.0.0.0 --port 8003 --reload
+  desativado:
+    image: alpine:3.20
+    command: ["sh", "-c", "echo 'app-appetito-cardapio-backend desativado: use o app-appetito-backend' && exit 1"]

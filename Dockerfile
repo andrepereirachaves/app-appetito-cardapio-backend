@@ -1,10 +1,3 @@
-FROM python:3.11-slim
-
-WORKDIR /app
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
-
-COPY . .
-
-EXPOSE 8003
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8003"]
+# Repositorio desativado em 15/12/2026. Nucleo oficial: app-appetito-backend.
+FROM alpine:3.20
+CMD ["sh", "-c", "echo 'app-appetito-cardapio-backend desativado: use o app-appetito-backend' && exit 1"]
